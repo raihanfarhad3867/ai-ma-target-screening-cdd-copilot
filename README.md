@@ -1,6 +1,6 @@
 # AI-Assisted M&A Target Screening & CDD Copilot
 
-![Executive Dashboard](assets/dashboard_preview.png)
+![Executive Dashboard](dashboard_preview.png)
 
 ## Overview
 
